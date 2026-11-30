@@ -13,6 +13,17 @@ const { title = siteName, description = '每周追踪设计与产品实践。', 
   <meta name="theme-color" content="#fcfcfc" />
   <link rel="icon" href="data:," />
   <title>{title}</title>
+  {import.meta.env.PROD && (
+    <script is:inline>
+      if (window.location.hostname === '1108.work') {
+        window._hmt = window._hmt || [];
+        const analytics = document.createElement('script');
+        analytics.async = true;
+        analytics.src = 'https://hm.baidu.com/hm.js?791ce084e71f5e1d1217d64c286c5180';
+        document.head.appendChild(analytics);
+      }
+    </script>
+  )}
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
