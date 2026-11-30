@@ -11,7 +11,7 @@ const { title = siteName, description = '每周追踪设计与产品实践。', 
   <meta name="robots" content="noindex, nofollow" />
   <meta name="description" content={description} />
   <meta name="theme-color" content="#fcfcfc" />
-  <link rel="icon" href="data:," />
+  <link rel="icon" href={base + '/favicon.ico'} sizes="16x16 32x32 48x48" />
   <title>{title}</title>
   {import.meta.env.PROD && (
     <script is:inline>
